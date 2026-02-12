@@ -1,0 +1,80 @@
+.medicine-grid-container {
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.medicine-grid {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.medicine-grid th {
+    background-color: #2c3e50;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.medicine-grid td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.medicine-grid tr:hover {
+    background-color: #f5f5f5 !important;
+}
+
+.medicine-grid .expiry-warning {
+    background-color: #ffebee !important;
+}
+
+.medicine-grid .stock-warning {
+    background-color: #fff9c4 !important;
+}
+
+.loading, .error, .no-results {
+    text-align: center;
+    padding: 40px;
+    font-size: 16px;
+}
+
+.error {
+    color: #d32f2f;
+    background-color: #ffebee;
+    border-radius: 4px;
+}
+
+.legend {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.color-box {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+}
+
+.color-box.expiry-warning {
+    background-color: #ffebee;
+    border: 1px solid #ef5350;
+}
+
+.color-box.stock-warning {
+    background-color: #fff9c4;
+    border: 1px solid #ffb300;
+}
